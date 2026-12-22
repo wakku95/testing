@@ -39,5 +39,6 @@ if(isset($_GET['id']) && !empty($_GET['id'])) {
         <input type="text" name="course" value="<?php echo $student['course']; ?>" required><br><br>
         <input type="submit" value="Update Student">
     </form>
+    hello world
 </body>
 </html>
