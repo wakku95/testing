@@ -40,5 +40,6 @@ if(isset($_GET['id']) && !empty($_GET['id'])) {
         <input type="submit" value="Update Student">
     </form>
     hello world
+    <h1>Update Student</h1>
 </body>
 </html>
