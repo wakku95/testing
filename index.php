@@ -42,5 +42,7 @@ $students = $stmt->fetchAll(PDO::FETCH_ASSOC);
             </tr>
         <?php endforeach; ?>
     </table>
+
+    <footer>this is a footer</footer>
 </body>
 </html>
