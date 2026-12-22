@@ -60,6 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <title>Document</title>
 </head>
 <body>
+    <h1>Login</h1>
     <form action="login.php" method="POST">
         <label for="email">Email:</label>
         <input type="email" name="email" required><br><br>
