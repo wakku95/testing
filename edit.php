@@ -28,7 +28,7 @@ if(isset($_GET['id']) && !empty($_GET['id'])) {
     <title>Document</title>
 </head>
 <body>
-    Update Student form
+    Update Student form  ddfdf
     <form action="update.php" method="POST">
         <input type="hidden" name="id" value="<?php echo $student['id']; ?>"><br>
         <label for="name">Name:</label>
